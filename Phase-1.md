@@ -1,7 +1,7 @@
-## Wearable Device
+### Wearable Device
 
-## Server
+### Server
 
-## State Algorithm
+### State Algorithm
 
-## MDS-UPDRS Assessment
+### MDS-UPDRS Assessment
